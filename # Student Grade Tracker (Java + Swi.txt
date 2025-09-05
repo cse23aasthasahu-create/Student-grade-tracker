@@ -1,0 +1,20 @@
+ Student Grade Tracker (Java + Swing)
+Project Description
+This is a Student Grade Tracker application built in **Java** using **Swing** for GUI.  
+It allows adding students, adding grades, calculating average, highest, and lowest scores, and displaying reports.
+ Features
+- Add multiple students
+- Add grades for each student
+- Calculate **Average, Highest, Lowest** score
+- Individual student report
+- Summary report of all students
+- GUI interface built with Swing
+ Tech Stack
+- **Language:** Java  
+- **GUI Library:** Swing  
+- **Concepts Used:** OOP, ArrayList, Event Handling
+ How to Run
+1. Open terminal / PowerShell in project folder.  
+2. Compile the code:
+   ```bash
+   javac GradeTrackerGUI.java
